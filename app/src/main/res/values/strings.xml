@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">دیده‌بان</string>
+    <string name="creator_label">سازنده: احمد شمسایی</string>
+    <string name="creator_name">احمد شمسایی</string>
+    <string name="tab_monitor">مانیتورینگ</string>
+    <string name="tab_logs">گزارش‌ها</string>
+    <string name="tab_settings">تنظیمات</string>
+    <string name="status_offline_ready">آفلاین آماده</string>
+    <string name="status_armed">نگهبانی فعال</string>
+    <string name="status_paused">در حال آماده‌باش</string>
+    <string name="action_arm">شروع نگهبانی</string>
+    <string name="action_disarm">توقف نگهبانی</string>
+    <string name="category_vehicle">خودرو</string>
+    <string name="category_person">انسان</string>
+    <string name="category_animal">حیوان</string>
+    <string name="category_other">سایر</string>
+    <string name="default_post_name">ورودی اصلی</string>
+    <string name="default_msg_vehicle">خودرو وارد شد</string>
+    <string name="default_msg_person">انسان وارد شد</string>
+    <string name="default_msg_animal">حیوان مشاهده شد</string>
+    <string name="default_msg_other">شیء ناشناس شناسایی شد</string>
+    <string name="cd_toggle_flash">روشن یا خاموش کردن چراغ قوه</string>
+    <string name="cd_switch_camera">تغییر دوربین جلو و عقب</string>
+    <string name="cd_toggle_alarm">خاموش یا روشن کردن آژیر</string>
+    <string name="cd_snapshot_capture">ثبت دستی تصویر</string>
+    <string name="cd_share_evidence">اشتراک‌گذاری تصویر شاهد</string>
+    <string name="cd_delete_event">حذف رخداد</string>
+    <string name="cd_resend_sms">ارسال مجدد پیامک</string>
+    <string name="cd_back">بازگشت</string>
+</resources>

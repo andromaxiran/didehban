@@ -1,0 +1,6 @@
+{
+  "name": "دیده‌بان",
+  "description": "اپلیکیشن فارسی تشخیص آفلاین اشیا (انسان، حیوان، خودرو) با MediaPipe، آلارم صوتی، ارسال خودکار پیامک به سرپرست و ثبت تصویر شواهد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
